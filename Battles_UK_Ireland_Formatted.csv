@@ -1,0 +1,11 @@
+Battle,Location,Brief Description,Latitude (N),Longitude (E/W),Color,Era
+Battle of Hastings (1066),"Battle, East Sussex, England","William of Normandy defeated King Harold II, beginning Norman rule in England.",50.9072°,0.4858°,gray,Norman conquest
+Battle of Bannockburn (1314),"Near Stirling, Scotland","Robert the Bruce led Scotland to victory over the English, securing independence.",56.0926°,-3.9353°,beige,Scottish independence
+Battle of Bosworth Field (1485),"Market Bosworth, Leicestershire, England","Henry Tudor defeated Richard III, ending the Wars of the Roses and founding the Tudor dynasty.",52.5780°,-1.4340°,orange,Wars of the Roses
+Battle of Marston Moor (1644),"Long Marston, North Yorkshire, England",Parliamentarian forces defeated Royalists in a major English Civil War turning point.,53.9623°,-1.2542°,darkgreen,English Civil War (early)
+Battle of Naseby (1645),"Naseby, Northamptonshire, England","The New Model Army crushed King Charles I's main force, sealing Parliament's advantage.",52.4153°,-0.9969°,lightgreen,English Civil War
+Battle of Dunbar (1650),"Dunbar, Scotland",Cromwell's army defeated Scottish Covenanters early in his Scottish campaign.,56.0000°,-2.5140°,green,Cromwellian campaigns
+Battle of Worcester (1651),"Worcester, England",Final battle of the English Civil War; Charles II was decisively defeated by Cromwell.,52.1886°,-2.2208°,green,Cromwellian campaigns
+Battle of Killiecrankie (1689),"Killiecrankie, Scotland","Jacobites defeated government forces, but leader Dundee was killed; rebels later subdued and Scottish clans forced to swear loyalty to King William III.",56.7361°,-3.7831°,lightblue,Jacobite/Glorious Revolution
+Battle of the Boyne (1690),"Near Drogheda, County Meath, Ireland","Protestant King William III defeated the Catholic former king, James II, near the River Boyne in Ireland.",53.7230°,-6.4170°,lightblue,Jacobite/Glorious Revolution
+Battle of Culloden (1746),"Near Inverness, Scotland",Charles Edward Stuart (Bonnie Prince Charlie) was defeated by King George II's army; ended the Jacobite uprising and forced Highland clans into submission.,57.4737°,-4.0918°,lightblue,Jacobite uprising
