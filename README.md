@@ -1,6 +1,16 @@
 
 # LIUK - Learning Resources
 
+## Website
+
+`docs/` is a plain static site (no build step), in black and white and made to print: existing resources, one map with seven themes (battles, the four nations, early Britain and invaders, places of interest, science and invention, writers and artists, Ireland and the Union), a printable timeline and six printable cheat sheets. To view it locally, serve the folder, for example `python -m http.server -d docs 8000`, then open http://localhost:8000/.
+
+- The timeline comes from the [Excalidraw drawing](https://excalidraw.com/#json=LrZOFGmoO7pYRqocxdIzR,6ngyPkH8Us_otz73ZLSk0Q); the cheat sheets from personal spreadsheets kept out of the repository. Both are written out in the HTML pages, so edit those directly.
+- Map places live in `docs/data/places.json`, one entry per place with its Wikipedia title; coordinates are taken from that article. The map uses [Leaflet](https://leafletjs.com/) (copied into `docs/vendor/leaflet/`, BSD licence) and [OpenStreetMap](https://www.openstreetmap.org/) tiles.
+- After regenerating the folium battle map, copy `battle_map.html` to `docs/map/`.
+- Unofficial: facts are written in our own words; nothing is copied from the official publications.
+- Licence: [MIT](LICENSE).
+
 Resources and notes from preparing for the Life in the UK (LIUK) exam, using the [official learning materials](https://www.officiallifeintheuk.co.uk/) and some useful online tools.
 
 ## Free Quiz

@@ -1,0 +1,218 @@
+/* Life in the UK: study notes. Paper, black ink, one flag. */
+
+:root {
+  --paper: #fbfaf6;
+  --ink: #141414;
+  --grey: #5a5a5a;
+  --rule: #141414;
+  --hair: #c9c6bd;
+  --navy: #1b2f63;
+  --amber: #a04a0a;
+  --serif: Charter, "Bitstream Charter", "Iowan Old Style", Georgia, serif;
+}
+
+* { box-sizing: border-box; }
+
+html { background: var(--paper); }
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font: 17px/1.5 var(--serif);
+  font-variant-numeric: oldstyle-nums;
+  -webkit-text-size-adjust: 100%;
+}
+
+a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+a:hover { text-decoration-thickness: 2px; }
+
+/* The flag, faded into the top-left corner. */
+.flag {
+  position: absolute;
+  top: 0; left: 0;
+  width: 300px; height: 150px;
+  opacity: 0.28;
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(135deg, #000 0%, rgba(0,0,0,.45) 35%, transparent 62%);
+          mask-image: linear-gradient(135deg, #000 0%, rgba(0,0,0,.45) 35%, transparent 62%);
+}
+
+.wrap { position: relative; max-width: 46rem; margin: 0 auto; padding: 0 1.25rem; }
+.wrap.wide { max-width: 60rem; }
+
+header.top { position: relative; padding: 4.5rem 0 0; }
+header.top .site { font-size: 0.95rem; letter-spacing: 0.02em; margin: 0; }
+header.top .site a { text-decoration: none; }
+nav.sections { margin: 0.35rem 0 0; padding: 0.4rem 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 0.95rem; }
+nav.sections a { margin-right: 1.4rem; text-decoration: none; }
+nav.sections a:hover, nav.sections a[aria-current="page"] { text-decoration: underline; }
+
+h1, h2, h3 { color: var(--navy); }
+h1 { font-size: 2.1rem; line-height: 1.15; font-weight: normal; margin: 2.2rem 0 0.6rem; }
+h2 { font-size: 1.3rem; font-weight: normal; margin: 2.4rem 0 0.5rem; padding-bottom: 0.2rem; border-bottom: 1px solid var(--navy); }
+h3 { font-size: 1rem; font-weight: bold; margin: 1.6rem 0 0.3rem; }
+p { margin: 0 0 0.8rem; }
+.small, .note { font-size: 0.9rem; color: var(--grey); }
+
+/* Home */
+.home h1 { font-size: 2.6rem; margin-top: 2.6rem; }
+dl.index { margin: 1.5rem 0; border-top: 1px solid var(--rule); }
+dl.index dt { font-size: 1.15rem; margin: 0; padding-top: 0.8rem; }
+dl.index dd { margin: 0; padding-bottom: 0.8rem; border-bottom: 1px solid var(--hair); }
+
+/* Lists of links */
+ul.links { list-style: none; margin: 0.4rem 0 1rem; padding: 0; }
+ul.links li { padding: 0.45rem 0; border-bottom: 1px solid var(--hair); }
+ul.links li:first-child { border-top: 1px solid var(--hair); }
+ul.links .what { display: block; font-size: 0.92rem; color: var(--grey); }
+
+/* Tables */
+table { border-collapse: collapse; width: 100%; margin: 0.4rem 0 1rem; font-size: 0.95rem; }
+th, td { text-align: left; vertical-align: top; padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid var(--hair); }
+thead th { font-weight: normal; font-style: italic; border-bottom: 1px solid var(--rule); }
+td.num, th.num { text-align: right; font-variant-numeric: lining-nums tabular-nums; }
+.yr { white-space: nowrap; font-variant-numeric: lining-nums tabular-nums; }
+
+/* Maps */
+.map-frame { display: block; width: 100%; height: 30rem; border: 1px solid var(--rule); background: #fff; margin: 0.6rem 0; }
+ol.ideas { padding-left: 1.3rem; }
+ol.ideas li { margin-bottom: 0.7rem; }
+ol.ideas b { font-weight: bold; }
+
+/* Print buttons */
+.tools { margin: 1rem 0; font-size: 0.9rem; }
+button.print {
+  font: inherit; font-size: 0.9rem; color: var(--ink); background: transparent;
+  border: 1px solid var(--ink); padding: 0.2rem 0.7rem; cursor: pointer; margin-right: 0.5rem;
+}
+button.print:hover { background: var(--ink); color: var(--paper); }
+
+/* Timeline */
+.era { margin-top: 1.8rem; break-inside: auto; }
+.era h2 { margin-top: 0; break-after: avoid; }
+.era h2 .span { font-size: 0.9rem; color: var(--grey); margin-left: 0.5rem; }
+ol.tl { list-style: none; margin: 0; padding: 0 0 0 0.9rem; border-left: 1px solid var(--rule); }
+ol.tl li { position: relative; display: grid; grid-template-columns: 6.2rem 1fr; column-gap: 0.8rem; padding: 0.22rem 0; break-inside: avoid; }
+ol.tl li::before { content: ""; position: absolute; left: -0.9rem; top: 0.85em; width: 0.5rem; border-top: 1px solid var(--rule); }
+ol.tl .d { font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
+ol.tl .e { }
+ol.tl .n { display: block; font-size: 0.88rem; color: var(--grey); font-style: italic; }
+ol.tl li.sub { grid-template-columns: 6.2rem 1fr; }
+.era .sub { break-inside: avoid; }
+.era h3 { margin: 0.8rem 0 0.2rem 0; font-size: 0.85rem; font-weight: normal; letter-spacing: 0.08em; text-transform: uppercase; color: var(--grey); }
+
+/* Cheat sheets */
+.sheet { margin-top: 2.5rem; padding-top: 0.5rem; }
+.sheet > h2 { font-size: 1.6rem; border-bottom: 2px solid var(--navy); }
+.sheet .cols { column-count: 2; column-gap: 2rem; }
+.sheet .cols > section { break-inside: avoid; }
+.sheet h3 { margin-top: 1rem; }
+.sheet table { font-size: 0.9rem; }
+.sheet .src { font-size: 0.8rem; color: var(--grey); margin-top: 0.6rem; }
+.sheet-tools { float: right; margin-top: 0.4rem; }
+
+footer.foot { margin: 4rem 0 2rem; padding-top: 0.6rem; border-top: 1px solid var(--rule); font-size: 0.85rem; color: var(--grey); }
+footer.foot p { margin: 0 0 0.4rem; }
+
+@media (max-width: 640px) {
+  body { font-size: 16px; }
+  .flag { width: 200px; height: 100px; }
+  header.top { padding-top: 3.2rem; }
+  .home h1 { font-size: 2rem; }
+  ol.tl li { grid-template-columns: 1fr; }
+  .sheet .cols { column-count: 1; }
+  .map-frame { height: 24rem; }
+}
+
+/* ---------- Print: A4, black on white ---------- */
+
+@page { size: A4; margin: 12mm 12mm 13mm; }
+
+@media print {
+  html, body { background: #fff; }
+  body { font-size: 9.5pt; line-height: 1.35; }
+  .flag, nav.sections, .tools, .sheet-tools, footer.foot, .screen-only { display: none !important; }
+  header.top { padding-top: 0; }
+  header.top .site { font-size: 8pt; color: var(--grey); }
+  .wrap, .wrap.wide { max-width: none; padding: 0; }
+  a { text-decoration: none; }
+  h1 { font-size: 18pt; margin: 2mm 0 3mm; }
+  h2 { font-size: 12pt; margin: 4mm 0 1.5mm; }
+  .era { margin-top: 3mm; }
+  ol.tl li { grid-template-columns: 21mm 1fr; padding: 0.4mm 0; }
+  ol.tl .n { font-size: 8.3pt; }
+  /* Timeline: two columns, details run on after the event */
+  .eras { column-count: 2; column-gap: 6mm; column-rule: 0.3pt solid #bbb; font-size: 8.2pt; line-height: 1.25; }
+  .eras .era { margin-top: 2.5mm; }
+  .eras .era:first-child { margin-top: 0; }
+  .eras .era h2 { font-size: 10.5pt; margin: 0 0 1mm; padding-bottom: 0.5mm; }
+  .eras .era h2 .span { font-size: 8pt; }
+  .eras .era h3 { margin: 1.2mm 0 0.3mm; font-size: 7pt; }
+  .eras ol.tl { padding-left: 2.2mm; }
+  .eras ol.tl li { grid-template-columns: 14mm 1fr; column-gap: 1.5mm; padding: 0.25mm 0; }
+  .eras ol.tl li::before { left: -2.2mm; width: 1.4mm; }
+  .eras ol.tl .n { display: inline; font-size: 7.6pt; }
+  .eras ol.tl .n::before { content: " "; }
+  .page-intro { font-size: 8.5pt; margin-bottom: 2mm; }
+  .sheet { margin: 0; padding: 0; break-before: page; }
+  .sheet:first-of-type { break-before: auto; }
+  .sheet > h2 { font-size: 15pt; margin-top: 0; }
+  .sheet table { font-size: 9.6pt; }
+  .sheet h3 { font-size: 11pt; margin-top: 3mm; }
+  .sheet .small { font-size: 9pt; }
+  th, td { padding: 0.5mm 2mm 0.5mm 0; }
+  .sheet .cols { column-count: 2; column-gap: 7mm; }
+  /* Print one sheet only */
+  body[data-only] .sheet:not(.only), body[data-only] .page-intro { display: none; }
+  body[data-only] .sheet.only { break-before: auto; }
+}
+
+/* ---------- The map ---------- */
+
+nav.themes { display: flex; flex-wrap: wrap; gap: 0.3rem 0.4rem; margin: 1.2rem 0 0.5rem; font-size: 0.92rem; }
+nav.themes a { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.15rem 0.55rem; border: 1px solid var(--hair); text-decoration: none; background: var(--paper); }
+nav.themes a:hover { border-color: var(--ink); }
+nav.themes a[aria-current] { border: 1px solid var(--ink); box-shadow: inset 0 -3px 0 var(--ink); font-weight: bold; background: #fff; }
+.theme-intro { font-style: italic; margin: 0.4rem 0; min-height: 1.5em; }
+.map { height: 36rem; border: 1px solid var(--rule); margin: 0.5rem 0; background: #f2f1ec; }
+.map .leaflet-tile-pane { filter: grayscale(1) contrast(0.85) brightness(1.08); opacity: 0.75; }
+.mk { background: none; border: 0; }
+.mk svg { display: block; overflow: visible; filter: drop-shadow(0 0 1.5px #fff) drop-shadow(0 0 1.5px #fff); }
+.leaflet-container { font: 14px/1.4 var(--serif); }
+.leaflet-popup-content-wrapper { border-radius: 0; box-shadow: none; border: 1px solid var(--ink); }
+.leaflet-popup-tip { box-shadow: none; border: 1px solid var(--ink); }
+.leaflet-popup-content { margin: 0.6rem 0.8rem; max-width: 16rem; }
+.leaflet-popup-content .pd { color: var(--grey); }
+.leaflet-container a.leaflet-popup-close-button { color: var(--ink); }
+.leaflet-bar a { border-radius: 0 !important; color: var(--ink); }
+.place-list h3 { display: flex; align-items: center; gap: 0.4rem; margin-top: 1.4rem; }
+.place-list table td:first-child { width: 6rem; }
+.place-list table td:nth-child(2) { width: 14rem; }
+a.w { display: inline-block; font-size: 0.72rem; line-height: 1; padding: 0.12rem 0.25rem; border: 1px solid currentColor; text-decoration: none; vertical-align: 0.1em; }
+a.w:hover { background: var(--ink); color: var(--paper); }
+
+@media (max-width: 640px) {
+  .map { height: 26rem; }
+  .place-list table td:nth-child(2) { width: auto; }
+}
+@media print {
+  nav.themes { display: none; }
+  .map { height: 150mm; break-inside: avoid; }
+  .leaflet-control-zoom { display: none; }
+}
+
+/* ---------- Timeline colour: dark blue structure, dark orange small print ---------- */
+.era h2 { color: var(--navy); border-bottom-color: var(--navy); }
+.era h2 .span, .era h3 { color: var(--navy); opacity: 0.8; }
+ol.tl { border-left-color: var(--navy); }
+ol.tl li::before { border-top-color: var(--navy); }
+ol.tl .d { color: var(--navy); }
+ol.tl .n, ol.tl .n a { color: var(--amber); }
+@media print {
+  h1, h2, h3, ol.tl .d, ol.tl .n { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+
+/* Timeline events: links that look like plain text */
+a.wl, a.wl:hover { color: inherit; text-decoration: none; }
+.era.since .note { font-style: italic; margin: 0.2rem 0 0.4rem; }
+@media print { .era.since .note { font-size: 7.8pt; margin: 0 0 1mm; } }

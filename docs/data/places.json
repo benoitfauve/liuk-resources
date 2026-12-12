@@ -1,0 +1,643 @@
+{
+ "themes": [
+  {
+   "id": "battles",
+   "name": "Battles",
+   "shape": "cross",
+   "color": "#c8102e",
+   "intro": "Battles fought in Britain and Ireland that the handbook mentions, from Hastings to Culloden.",
+   "places": [
+    {
+     "name": "Hastings",
+     "date": "1066",
+     "note": "William of Normandy defeats King Harold. Norman rule in England begins.",
+     "wiki": "Battle of Hastings",
+     "lat": 50.915,
+     "lon": 0.4858
+    },
+    {
+     "name": "Bannockburn",
+     "date": "1314",
+     "note": "Robert the Bruce defeats the English. Scotland stays independent.",
+     "wiki": "Battle of Bannockburn",
+     "lat": 56.0933,
+     "lon": -3.9378
+    },
+    {
+     "name": "Bosworth Field",
+     "date": "1485",
+     "note": "Henry Tudor defeats Richard III. The Wars of the Roses end; the Tudors begin.",
+     "wiki": "Battle of Bosworth Field",
+     "lat": 52.5911,
+     "lon": -1.4103
+    },
+    {
+     "name": "Marston Moor",
+     "date": "1644",
+     "note": "Civil War: a decisive win for Parliament over the Royalists.",
+     "wiki": "Battle of Marston Moor",
+     "lat": 53.9623,
+     "lon": -1.2542
+    },
+    {
+     "name": "Naseby",
+     "date": "1645",
+     "note": "Civil War: Parliament's New Model Army defeats Charles I's main army.",
+     "wiki": "Battle of Naseby",
+     "lat": 52.3969,
+     "lon": -0.9885
+    },
+    {
+     "name": "Dunbar",
+     "date": "1650",
+     "note": "Cromwell defeats the Scots, who had declared Charles II king.",
+     "wiki": "Battle of Dunbar (1650)",
+     "lat": 55.9838,
+     "lon": -2.4844
+    },
+    {
+     "name": "Worcester",
+     "date": "1651",
+     "note": "The last battle of the Civil Wars. Charles II escapes abroad.",
+     "wiki": "Battle of Worcester",
+     "lat": 52.1886,
+     "lon": -2.2208
+    },
+    {
+     "name": "Killiecrankie",
+     "date": "1689",
+     "note": "The Jacobites win but lose their leader, Viscount Dundee. The rising fails.",
+     "wiki": "Battle of Killiecrankie",
+     "lat": 56.7514,
+     "lon": -3.785
+    },
+    {
+     "name": "The Boyne",
+     "date": "1690",
+     "note": "Protestant William III defeats Catholic James II.",
+     "wiki": "Battle of the Boyne",
+     "lat": 53.7231,
+     "lon": -6.4236
+    },
+    {
+     "name": "Culloden",
+     "date": "1746",
+     "note": "George II's army defeats Bonnie Prince Charlie. The last Jacobite rising ends.",
+     "wiki": "Battle of Culloden",
+     "lat": 57.4772,
+     "lon": -4.0925
+    }
+   ]
+  },
+  {
+   "id": "nations",
+   "name": "Four nations",
+   "shape": "square",
+   "color": "#012169",
+   "intro": "Where each nation is governed from, with its patron saint, saint's day and flower.",
+   "places": [
+    {
+     "name": "Westminster, London",
+     "date": "",
+     "note": "UK Parliament, and capital of England. England: St George, 23 April; the rose.",
+     "wiki": "Palace of Westminster",
+     "lat": 51.4992,
+     "lon": -0.1247
+    },
+    {
+     "name": "Holyrood, Edinburgh",
+     "date": "1999",
+     "note": "Scottish Parliament. Scotland: St Andrew, 30 November; the thistle.",
+     "wiki": "Scottish Parliament Building",
+     "lat": 55.9522,
+     "lon": -3.1747
+    },
+    {
+     "name": "Senedd, Cardiff",
+     "date": "1999",
+     "note": "Welsh Parliament (first the National Assembly for Wales). Wales: St David, 1 March; the daffodil.",
+     "wiki": "Senedd building",
+     "lat": 51.4637,
+     "lon": -3.1625
+    },
+    {
+     "name": "Stormont, Belfast",
+     "date": "1999",
+     "note": "Northern Ireland Assembly. Northern Ireland: St Patrick, 17 March; the shamrock.",
+     "wiki": "Parliament Buildings (Northern Ireland)",
+     "lat": 54.605,
+     "lon": -5.8321
+    },
+    {
+     "name": "St Davids",
+     "date": "",
+     "note": "Britain's smallest city, where St David founded a monastery. His shrine is in the cathedral.",
+     "wiki": "St Davids Cathedral",
+     "lat": 51.8819,
+     "lon": -5.2683
+    },
+    {
+     "name": "St Andrews",
+     "date": "",
+     "note": "Named after Scotland's patron saint; said to have held his relics.",
+     "wiki": "St Andrews",
+     "lat": 56.3404,
+     "lon": -2.7955
+    },
+    {
+     "name": "Downpatrick",
+     "date": "",
+     "note": "St Patrick is said to be buried at Down Cathedral.",
+     "wiki": "Down Cathedral",
+     "lat": 54.3271,
+     "lon": -5.7225
+    }
+   ]
+  },
+  {
+   "id": "early",
+   "name": "Early Britain and invaders",
+   "shape": "triangle",
+   "color": "#8a5a19",
+   "intro": "The first settlers, then each wave of invaders: Romans, Anglo-Saxons, Vikings and Normans.",
+   "places": [
+    {
+     "name": "Skara Brae",
+     "date": "c. 3000 BC",
+     "note": "Stone Age village in Orkney, the best preserved in northern Europe.",
+     "wiki": "Skara Brae",
+     "lat": 59.0487,
+     "lon": -3.3417
+    },
+    {
+     "name": "Stonehenge",
+     "date": "c. 3000 BC",
+     "note": "Stone circle in Wiltshire, probably for seasonal ceremonies.",
+     "wiki": "Stonehenge",
+     "lat": 51.1789,
+     "lon": -1.8261
+    },
+    {
+     "name": "Maiden Castle",
+     "date": "Iron Age",
+     "note": "A huge hill fort in Dorset.",
+     "wiki": "Maiden Castle, Dorset",
+     "lat": 50.695,
+     "lon": -2.47
+    },
+    {
+     "name": "Colchester",
+     "date": "AD 43",
+     "note": "The first Roman capital of Britain, burnt by Boudicca's army in AD 60 or 61.",
+     "wiki": "Colchester",
+     "lat": 51.8917,
+     "lon": 0.903
+    },
+    {
+     "name": "Housesteads",
+     "date": "AD 122",
+     "note": "A fort on Hadrian's Wall, built to keep out the Picts.",
+     "wiki": "Housesteads Roman Fort",
+     "lat": 55.013,
+     "lon": -2.331
+    },
+    {
+     "name": "Vindolanda",
+     "date": "c. AD 85",
+     "note": "Roman fort, older than Hadrian's Wall and just south of it, famous for its writing tablets.",
+     "wiki": "Vindolanda",
+     "lat": 54.9911,
+     "lon": -2.3608
+    },
+    {
+     "name": "Iona",
+     "date": "563",
+     "note": "St Columba founds a monastery here, from Ireland.",
+     "wiki": "Iona",
+     "lat": 56.33,
+     "lon": -6.41
+    },
+    {
+     "name": "Canterbury",
+     "date": "597",
+     "note": "St Augustine arrives and becomes the first Archbishop of Canterbury.",
+     "wiki": "Canterbury Cathedral",
+     "lat": 51.2797,
+     "lon": 1.0831
+    },
+    {
+     "name": "Sutton Hoo",
+     "date": "c. 625",
+     "note": "An Anglo-Saxon king buried in a ship, with his treasure, in Suffolk.",
+     "wiki": "Sutton Hoo",
+     "lat": 52.0897,
+     "lon": 1.3389
+    },
+    {
+     "name": "Lindisfarne",
+     "date": "793",
+     "note": "An early Viking raid on the monastery on Holy Island.",
+     "wiki": "Lindisfarne",
+     "lat": 55.68,
+     "lon": -1.8025
+    },
+    {
+     "name": "York (Jorvik)",
+     "date": "866",
+     "note": "Taken by the Vikings; the capital of their kingdom in the north.",
+     "wiki": "Scandinavian York",
+     "lat": 53.9575,
+     "lon": -1.0803
+    },
+    {
+     "name": "Grimsby",
+     "date": "",
+     "note": "A Danelaw place name: -by means farm or village in Old Norse.",
+     "wiki": "Grimsby",
+     "lat": 53.5675,
+     "lon": -0.08
+    },
+    {
+     "name": "Scunthorpe",
+     "date": "",
+     "note": "A Danelaw place name: -thorpe means a small settlement.",
+     "wiki": "Scunthorpe",
+     "lat": 53.5809,
+     "lon": -0.6502
+    },
+    {
+     "name": "Pevensey",
+     "date": "1066",
+     "note": "William of Normandy lands here before the Battle of Hastings.",
+     "wiki": "Pevensey Castle",
+     "lat": 50.8188,
+     "lon": 0.3342
+    }
+   ]
+  },
+  {
+   "id": "places",
+   "name": "Places of interest",
+   "shape": "ring",
+   "color": "#2e7d32",
+   "intro": "Landmarks and landscapes the handbook describes, across the four nations.",
+   "places": [
+    {
+     "name": "Big Ben",
+     "date": "1859",
+     "note": "The nickname of the great bell in the clock tower of the Palace of Westminster, now the Elizabeth Tower.",
+     "wiki": "Big Ben",
+     "lat": 51.5007,
+     "lon": -0.1245
+    },
+    {
+     "name": "London Eye",
+     "date": "2000",
+     "note": "A giant observation wheel on the south bank of the Thames, built for the millennium.",
+     "wiki": "London Eye",
+     "lat": 51.5033,
+     "lon": -0.1194
+    },
+    {
+     "name": "Tower of London",
+     "date": "1078",
+     "note": "Begun by William the Conqueror. Home of the Crown Jewels, guarded by the Yeoman Warders.",
+     "wiki": "Tower of London",
+     "lat": 51.5081,
+     "lon": -0.0761
+    },
+    {
+     "name": "Eden Project",
+     "date": "2001",
+     "note": "Giant domes in Cornwall holding plants from around the world.",
+     "wiki": "Eden Project",
+     "lat": 50.3619,
+     "lon": -4.7447
+    },
+    {
+     "name": "Lake District",
+     "date": "",
+     "note": "England's largest national park, with its deepest lake, Wastwater, and highest mountain, Scafell Pike.",
+     "wiki": "Lake District",
+     "lat": 54.5,
+     "lon": -3.1667
+    },
+    {
+     "name": "Eryri (Snowdonia)",
+     "date": "",
+     "note": "Mountainous national park in north Wales; Snowdon (Yr Wyddfa) is the highest mountain in Wales.",
+     "wiki": "Snowdonia",
+     "lat": 52.9,
+     "lon": -3.85
+    },
+    {
+     "name": "Loch Lomond and the Trossachs",
+     "date": "",
+     "note": "Scotland's first national park, around the largest lake in mainland Britain.",
+     "wiki": "Loch Lomond and The Trossachs National Park",
+     "lat": 56.25,
+     "lon": -4.6167
+    },
+    {
+     "name": "Edinburgh Castle",
+     "date": "",
+     "note": "Fortress on a volcanic rock above the city; the Scottish Crown Jewels are kept here.",
+     "wiki": "Edinburgh Castle",
+     "lat": 55.9486,
+     "lon": -3.2008
+    },
+    {
+     "name": "Giant's Causeway",
+     "date": "",
+     "note": "About 40,000 basalt columns on the coast of County Antrim, Northern Ireland.",
+     "wiki": "Giant's Causeway",
+     "lat": 55.2408,
+     "lon": -6.5117
+    }
+   ]
+  },
+  {
+   "id": "inventions",
+   "name": "Science and invention",
+   "shape": "dot",
+   "color": "#7b1fa2",
+   "intro": "Where British discoveries and inventions happened.",
+   "places": [
+    {
+     "name": "Woolsthorpe Manor",
+     "date": "1642",
+     "note": "Birthplace of Isaac Newton, in Lincolnshire.",
+     "wiki": "Woolsthorpe Manor",
+     "lat": 52.8092,
+     "lon": -0.6306
+    },
+    {
+     "name": "Frith Street, Soho",
+     "date": "1926",
+     "note": "John Logie Baird first shows television here.",
+     "wiki": "Frith Street",
+     "lat": 51.5142,
+     "lon": -0.1319
+    },
+    {
+     "name": "Daventry",
+     "date": "1935",
+     "note": "Sir Robert Watson-Watt's team proves radar can detect an aircraft.",
+     "wiki": "Daventry",
+     "lat": 52.2578,
+     "lon": -1.1628
+    },
+    {
+     "name": "St Mary's Hospital, London",
+     "date": "1928",
+     "note": "Alexander Fleming discovers penicillin.",
+     "wiki": "St Mary's Hospital, London",
+     "lat": 51.5172,
+     "lon": -0.1731
+    },
+    {
+     "name": "Bletchley Park",
+     "date": "1939–1945",
+     "note": "Wartime code-breaking; Alan Turing works here.",
+     "wiki": "Bletchley Park",
+     "lat": 51.9981,
+     "lon": -0.7411
+    },
+    {
+     "name": "The Eagle, Cambridge",
+     "date": "1953",
+     "note": "The pub where Francis Crick announced the structure of DNA, found at the nearby Cavendish Laboratory.",
+     "wiki": "The Eagle, Cambridge",
+     "lat": 52.204,
+     "lon": 0.1182
+    },
+    {
+     "name": "Jodrell Bank, Cheshire",
+     "date": "1957",
+     "note": "Sir Bernard Lovell's radio telescope, once the largest in the world.",
+     "wiki": "Jodrell Bank Observatory",
+     "lat": 53.2362,
+     "lon": -2.3071
+    },
+    {
+     "name": "East Cowes, Isle of Wight",
+     "date": "1959",
+     "note": "The first full-size hovercraft, after Sir Christopher Cockerell's design, is built here.",
+     "wiki": "East Cowes",
+     "lat": 50.757,
+     "lon": -1.2865
+    },
+    {
+     "name": "Dunsfold, Surrey",
+     "date": "1960s",
+     "note": "Test airfield of the Harrier jump jet, which takes off vertically.",
+     "wiki": "Dunsfold Aerodrome",
+     "lat": 51.115,
+     "lon": -0.5325
+    },
+    {
+     "name": "Enfield, north London",
+     "date": "1967",
+     "note": "The first cash machine, at Barclays Bank. James Goodfellow invented the PIN system.",
+     "wiki": "Enfield, London",
+     "lat": 51.6522,
+     "lon": -0.0808
+    },
+    {
+     "name": "Filton, Bristol",
+     "date": "1969",
+     "note": "The first British-built Concorde flies from here. Made with France.",
+     "wiki": "Bristol Filton Airport",
+     "lat": 51.5194,
+     "lon": -2.5936
+    },
+    {
+     "name": "Oldham",
+     "date": "1978",
+     "note": "The first IVF baby is born, after the work of Sir Robert Edwards and Patrick Steptoe.",
+     "wiki": "Royal Oldham Hospital",
+     "lat": 53.5528,
+     "lon": -2.1227
+    },
+    {
+     "name": "University of Nottingham",
+     "date": "1970s",
+     "note": "Sir Peter Mansfield helps develop the MRI scanner.",
+     "wiki": "University of Nottingham",
+     "lat": 52.939,
+     "lon": -1.197
+    },
+    {
+     "name": "Roslin Institute",
+     "date": "1996",
+     "note": "Dolly the sheep, the first cloned mammal: Sir Ian Wilmut and Keith Campbell.",
+     "wiki": "Roslin Institute",
+     "lat": 55.8656,
+     "lon": -3.1983
+    },
+    {
+     "name": "Stoke Mandeville",
+     "date": "1948",
+     "note": "Sir Ludwig Guttmann's games for injured servicemen, the start of the Paralympics.",
+     "wiki": "Stoke Mandeville Hospital",
+     "lat": 51.7861,
+     "lon": -0.7914
+    }
+   ]
+  },
+  {
+   "id": "writers",
+   "name": "Writers, artists and composers",
+   "shape": "diamond",
+   "color": "#00838f",
+   "intro": "Birthplaces and homes of the writers, painters and composers in the handbook.",
+   "places": [
+    {
+     "name": "Stratford-upon-Avon",
+     "date": "1564",
+     "note": "William Shakespeare is born here.",
+     "wiki": "Shakespeare's Birthplace",
+     "lat": 52.1939,
+     "lon": -1.708
+    },
+    {
+     "name": "Chawton, Hampshire",
+     "date": "1809",
+     "note": "Jane Austen's home, where she revised and wrote her novels.",
+     "wiki": "Jane Austen's House Museum",
+     "lat": 51.1331,
+     "lon": -0.989
+    },
+    {
+     "name": "Grasmere, Lake District",
+     "date": "1799",
+     "note": "William Wordsworth lives at Dove Cottage and writes poems inspired by the landscape.",
+     "wiki": "Dove Cottage",
+     "lat": 54.4543,
+     "lon": -3.0164
+    },
+    {
+     "name": "Alloway, Ayrshire",
+     "date": "1759",
+     "note": "Robert Burns is born in this cottage.",
+     "wiki": "Burns Cottage",
+     "lat": 55.4328,
+     "lon": -4.6335
+    },
+    {
+     "name": "Abbotsford, Scottish Borders",
+     "date": "1820s",
+     "note": "Home of Sir Walter Scott.",
+     "wiki": "Abbotsford, Scottish Borders",
+     "lat": 55.5997,
+     "lon": -2.7819
+    },
+    {
+     "name": "Portsmouth",
+     "date": "1812",
+     "note": "Charles Dickens is born here.",
+     "wiki": "Charles Dickens' Birthplace Museum",
+     "lat": 50.807,
+     "lon": -1.0872
+    },
+    {
+     "name": "Flatford Mill, Suffolk",
+     "date": "1821",
+     "note": "The scene of John Constable's <i>The Hay Wain</i>, in Dedham Vale.",
+     "wiki": "Flatford Mill",
+     "lat": 51.9588,
+     "lon": 1.0215
+    },
+    {
+     "name": "Higher Bockhampton, Dorset",
+     "date": "1840",
+     "note": "Thomas Hardy is born here; Dorset becomes the Wessex of his novels.",
+     "wiki": "Thomas Hardy's Cottage",
+     "lat": 50.7315,
+     "lon": -2.3863
+    },
+    {
+     "name": "Lower Broadheath, Worcestershire",
+     "date": "1857",
+     "note": "Sir Edward Elgar is born here.",
+     "wiki": "Elgar Birthplace Museum",
+     "lat": 52.2,
+     "lon": -2.28
+    },
+    {
+     "name": "Aldeburgh, Suffolk",
+     "date": "1948",
+     "note": "Benjamin Britten founds a music festival in the town that inspired <i>Peter Grimes</i>.",
+     "wiki": "Aldeburgh",
+     "lat": 52.15,
+     "lon": 1.6
+    },
+    {
+     "name": "Perry Green, Hertfordshire",
+     "date": "1940s",
+     "note": "Henry Moore's home and studio, now with his sculptures in the grounds.",
+     "wiki": "Henry Moore Foundation",
+     "lat": 51.8369,
+     "lon": 0.0864
+    }
+   ]
+  },
+  {
+   "id": "ireland",
+   "name": "Ireland and the Union",
+   "shape": "ringdot",
+   "color": "#e06c00",
+   "intro": "English rule, plantation, union and partition in Ireland.",
+   "places": [
+    {
+     "name": "Dublin Castle",
+     "date": "c. 1200",
+     "note": "Centre of English rule in the Pale, the area around Dublin.",
+     "wiki": "Dublin Castle",
+     "lat": 53.3429,
+     "lon": -6.2675
+    },
+    {
+     "name": "Derry / Londonderry",
+     "date": "1613",
+     "note": "Walls built by London companies for the Plantation of Ulster.",
+     "wiki": "Derry city walls",
+     "lat": 54.9975,
+     "lon": -7.32
+    },
+    {
+     "name": "Drogheda",
+     "date": "1649",
+     "note": "Cromwell takes the town by storm as he crushes Ireland.",
+     "wiki": "Siege of Drogheda",
+     "lat": 53.7139,
+     "lon": -6.3503
+    },
+    {
+     "name": "The Boyne",
+     "date": "1690",
+     "note": "William III defeats James II.",
+     "wiki": "Battle of the Boyne",
+     "lat": 53.7231,
+     "lon": -6.4236
+    },
+    {
+     "name": "General Post Office, Dublin",
+     "date": "1916",
+     "note": "Headquarters of the Easter Rising.",
+     "wiki": "General Post Office, Dublin",
+     "lat": 53.3493,
+     "lon": -6.2611
+    },
+    {
+     "name": "Stormont, Belfast",
+     "date": "1921",
+     "note": "Northern Ireland's own parliament from 1921 (this building from 1932), suspended in 1972. The Good Friday Agreement of 1998 led to the Assembly that sits here now.",
+     "wiki": "Parliament Buildings (Northern Ireland)",
+     "lat": 54.605,
+     "lon": -5.8321
+    }
+   ]
+  }
+ ]
+}

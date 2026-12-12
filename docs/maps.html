@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maps · Life in the UK</title>
+<meta name="description" content="One map, seven themes: battles, the four nations, invaders, places of interest, inventions, writers and artists, Ireland.">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<img class="flag" src="img/union-flag.svg" alt="">
+<div class="wrap wide">
+<header class="top">
+  <p class="site"><a href="index.html">Life in the UK: study notes</a></p>
+  <nav class="sections">
+    <a href="resources.html">Resources</a>
+    <a href="maps.html" aria-current="page">Maps</a>
+    <a href="timeline.html">Timeline</a>
+    <a href="sheets.html">Cheat sheets</a>
+  </nav>
+</header>
+
+<main>
+  <h1>Learn with maps</h1>
+  <p>Much of the handbook happens in places: battles, castles, walls, birthplaces, borders. One map, seven themes. Pick a theme to see it alone, or see them all together; click a symbol for the story.</p>
+
+  <nav class="themes" id="themes" aria-label="Map themes"></nav>
+  <p class="theme-intro" id="theme-intro"></p>
+  <div id="map" class="map" role="region" aria-label="Map of places from the handbook"></div>
+  <p class="small">Positions come from each place's Wikipedia article. Click the map to zoom with the mouse wheel. Each theme has its own address to share, for example <a href="#battles">maps.html#battles</a>. The original battle map, made with folium, is <a href="map/battle_map.html">still here</a>.</p>
+
+  <section class="place-list" id="places" aria-live="polite"></section>
+
+  <h2>Maps made by others</h2>
+  <ul class="links">
+    <li><a href="https://whc.unesco.org/en/statesparties/gb">UNESCO World Heritage sites in the UK</a><span class="what">Stonehenge, Hadrian's Wall, the Giant's Causeway, Edinburgh's Old and New Towns, the castles of Edward I in Wales, and more, with a map.</span></li>
+    <li><a href="https://www.english-heritage.org.uk/visit/places/">English Heritage: places to visit</a><span class="what">A map of castles, abbeys and sites in England, including Stonehenge, Dover Castle and Hadrian's Wall forts such as Housesteads.</span></li>
+    <li><a href="https://www.historicenvironment.scot/visit-a-place/">Historic Environment Scotland: visit a place</a><span class="what">Edinburgh Castle, Skara Brae, Iona Abbey and other Scottish sites on a map.</span></li>
+    <li><a href="https://cadw.gov.wales/visit/places-to-visit">Cadw: places to visit</a><span class="what">Welsh castles and abbeys, including Conwy and Caernarfon.</span></li>
+    <li><a href="https://www.nationaltrust.org.uk/visit">National Trust: places to visit</a><span class="what">Houses, gardens and coast in England, Wales and Northern Ireland, such as the Giant's Causeway.</span></li>
+    <li><a href="https://maps.nls.uk/">National Library of Scotland: maps</a><span class="what">Historic maps of Scotland and the whole of Britain, viewable over a modern map.</span></li>
+  </ul>
+</main>
+
+<footer class="foot">
+  <p>Unofficial. Not affiliated with the Home Office or the handbook's publisher. Written from personal study notes, in our own words; nothing is copied from the official publications. Check anything that matters against the handbook.</p>
+  <p><a href="https://github.com/benoitfauve/liuk-resources/blob/main/LICENSE">MIT licence</a>. Source and corrections: <a href="https://github.com/benoitfauve/liuk-resources">github.com/benoitfauve/liuk-resources</a>.</p>
+</footer>
+</div>
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="js/maps.js"></script>
+</body>
+</html>

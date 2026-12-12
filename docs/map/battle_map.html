@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_13cac87bbee793e31ca315164307fd1b {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_13cac87bbee793e31ca315164307fd1b" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_13cac87bbee793e31ca315164307fd1b = L.map(
+                "map_13cac87bbee793e31ca315164307fd1b",
+                {
+                    center: [54.5, -3.5],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 6,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_0f9e25bc5fd27100d8b8b506c337d384 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_0f9e25bc5fd27100d8b8b506c337d384.addTo(map_13cac87bbee793e31ca315164307fd1b);
+        
+    
+            var marker_d612e5464612788b04c55a8c244fae3b = L.marker(
+                [50.9072, 0.4858],
+                {
+}
+            ).addTo(map_13cac87bbee793e31ca315164307fd1b);
+        
+    
+            var icon_37771c9b8c6bb3b939b7e5de06672868 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d3d21ebef2dbeb7cc885b83fa03ea9ee = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_61e9eaf8764ce3ce3f6ee126a90cdfd4 = $(`<div id="html_61e9eaf8764ce3ce3f6ee126a90cdfd4" style="width: 100.0%; height: 100.0%;">         <div style="width: 300px;">             <h4>Battle of Hastings (1066)</h4>             <p><b>Location:</b> Battle, East Sussex, England</p>             <p><b>Description:</b> William of Normandy defeated King Harold II, beginning Norman rule in England.</p>         </div>         </div>`)[0];
+                popup_d3d21ebef2dbeb7cc885b83fa03ea9ee.setContent(html_61e9eaf8764ce3ce3f6ee126a90cdfd4);
+            
+        
+
+        marker_d612e5464612788b04c55a8c244fae3b.bindPopup(popup_d3d21ebef2dbeb7cc885b83fa03ea9ee)
+        ;
+
+        
+    
+    
+            marker_d612e5464612788b04c55a8c244fae3b.bindTooltip(
+                `<div>
+                     Battle of Hastings (1066)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d612e5464612788b04c55a8c244fae3b.setIcon(icon_37771c9b8c6bb3b939b7e5de06672868);
+            
+    
+            var marker_fba2f98943e8e76ad87b0754bc5e756c = L.marker(
+                [56.0926, -3.9353],
+                {
+}
+            ).addTo(map_13cac87bbee793e31ca315164307fd1b);
+        
+    
+            var icon_a04636b8d9c1e1fe1e42e64d36f49c88 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "beige",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_874e3ad5dde78a108429cf1aeac2b835 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5df15c2252304c7f8187025d47c497af = $(`<div id="html_5df15c2252304c7f8187025d47c497af" style="width: 100.0%; height: 100.0%;">         <div style="width: 300px;">             <h4>Battle of Bannockburn (1314)</h4>             <p><b>Location:</b> Near Stirling, Scotland</p>             <p><b>Description:</b> Robert the Bruce led Scotland to victory over the English, securing independence.</p>         </div>         </div>`)[0];
+                popup_874e3ad5dde78a108429cf1aeac2b835.setContent(html_5df15c2252304c7f8187025d47c497af);
+            
+        
+
+        marker_fba2f98943e8e76ad87b0754bc5e756c.bindPopup(popup_874e3ad5dde78a108429cf1aeac2b835)
+        ;
+
+        
+    
+    
+            marker_fba2f98943e8e76ad87b0754bc5e756c.bindTooltip(
+                `<div>
+                     Battle of Bannockburn (1314)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_fba2f98943e8e76ad87b0754bc5e756c.setIcon(icon_a04636b8d9c1e1fe1e42e64d36f49c88);
+            
+    
+            var marker_88edd64a77ffe3779967ace57f8dd154 = L.marker(
+                [52.578, -1.434],
+                {
+}
+            ).addTo(map_13cac87bbee793e31ca315164307fd1b);
+        
+    
+            var icon_19239ae2b7ad32c8837e9f1477b86c39 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d024d287831b9aa163adb6e84e347bd3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8dfcca20998569b66454ed21a98d7014 = $(`<div id="html_8dfcca20998569b66454ed21a98d7014" style="width: 100.0%; height: 100.0%;">         <div style="width: 300px;">             <h4>Battle of Bosworth Field (1485)</h4>             <p><b>Location:</b> Market Bosworth, Leicestershire, England</p>             <p><b>Description:</b> Henry Tudor defeated Richard III, ending the Wars of the Roses and founding the Tudor dynasty.</p>         </div>         </div>`)[0];
+                popup_d024d287831b9aa163adb6e84e347bd3.setContent(html_8dfcca20998569b66454ed21a98d7014);
+            
+        
+
+        marker_88edd64a77ffe3779967ace57f8dd154.bindPopup(popup_d024d287831b9aa163adb6e84e347bd3)
+        ;
+
+        
+    
+    
+            marker_88edd64a77ffe3779967ace57f8dd154.bindTooltip(
+                `<div>
+                     Battle of Bosworth Field (1485)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_88edd64a77ffe3779967ace57f8dd154.setIcon(icon_19239ae2b7ad32c8837e9f1477b86c39);
+            
+    
+            var marker_efa5cc77fc98a1a8ca4aca1d9605ccc2 = L.marker(
+                [53.9623, -1.2542],
+                {
+}
+            ).addTo(map_13cac87bbee793e31ca315164307fd1b);
+        
+    
+            var icon_51b57cef9ec9cb13dc2a709f20d21233 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fd3d741e3e72963aaeb2503972584ff2 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d7c04f006b59ccb28db1afd082b20bd6 = $(`<div id="html_d7c04f006b59ccb28db1afd082b20bd6" style="width: 100.0%; height: 100.0%;">         <div style="width: 300px;">             <h4>Battle of Marston Moor (1644)</h4>             <p><b>Location:</b> Long Marston, North Yorkshire, England</p>             <p><b>Description:</b> Parliamentarian forces defeated Royalists in a major English Civil War turning point.</p>         </div>         </div>`)[0];
+                popup_fd3d741e3e72963aaeb2503972584ff2.setContent(html_d7c04f006b59ccb28db1afd082b20bd6);
+            
+        
+
+        marker_efa5cc77fc98a1a8ca4aca1d9605ccc2.bindPopup(popup_fd3d741e3e72963aaeb2503972584ff2)
+        ;
+
+        
+    
+    
+            marker_efa5cc77fc98a1a8ca4aca1d9605ccc2.bindTooltip(
+                `<div>
+                     Battle of Marston Moor (1644)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_efa5cc77fc98a1a8ca4aca1d9605ccc2.setIcon(icon_51b57cef9ec9cb13dc2a709f20d21233);
+            
+    
+            var marker_ed7ec7e779fa757d0f4c1efbcba320fa = L.marker(
+                [52.4153, -0.9969],
+                {
+}
+            ).addTo(map_13cac87bbee793e31ca315164307fd1b);
+        
+    
+            var icon_f79e6e355a724a295e96806ae6089fbc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightgreen",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_178309b5d8bd483f3dcd3c947d53137d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0e99ff3a86e4f74295d8b5a6e8ceedd8 = $(`<div id="html_0e99ff3a86e4f74295d8b5a6e8ceedd8" style="width: 100.0%; height: 100.0%;">         <div style="width: 300px;">             <h4>Battle of Naseby (1645)</h4>             <p><b>Location:</b> Naseby, Northamptonshire, England</p>             <p><b>Description:</b> The New Model Army crushed King Charles I’s main force, sealing Parliament's advantage.</p>         </div>         </div>`)[0];
+                popup_178309b5d8bd483f3dcd3c947d53137d.setContent(html_0e99ff3a86e4f74295d8b5a6e8ceedd8);
+            
+        
+
+        marker_ed7ec7e779fa757d0f4c1efbcba320fa.bindPopup(popup_178309b5d8bd483f3dcd3c947d53137d)
+        ;
+
+        
+    
+    
+            marker_ed7ec7e779fa757d0f4c1efbcba320fa.bindTooltip(
+                `<div>
+                     Battle of Naseby (1645)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ed7ec7e779fa757d0f4c1efbcba320fa.setIcon(icon_f79e6e355a724a295e96806ae6089fbc);
+            
+    
+            var marker_4018822cb1c7ad05507a08813fd3056c = L.marker(
+                [56.0, -2.514],
+                {
+}
+            ).addTo(map_13cac87bbee793e31ca315164307fd1b);
+        
+    
+            var icon_c60beb8541c880075b7e9e2e74cbbc72 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fe51d00851d5dc0fbe0a2fdb7d3ce029 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d674b101b98aaf38418086a0b065ebfb = $(`<div id="html_d674b101b98aaf38418086a0b065ebfb" style="width: 100.0%; height: 100.0%;">         <div style="width: 300px;">             <h4>Battle of Dunbar (1650)</h4>             <p><b>Location:</b> Dunbar, Scotland</p>             <p><b>Description:</b> Cromwell's army defeated Scottish Covenanters early in his Scottish campaign.</p>         </div>         </div>`)[0];
+                popup_fe51d00851d5dc0fbe0a2fdb7d3ce029.setContent(html_d674b101b98aaf38418086a0b065ebfb);
+            
+        
+
+        marker_4018822cb1c7ad05507a08813fd3056c.bindPopup(popup_fe51d00851d5dc0fbe0a2fdb7d3ce029)
+        ;
+
+        
+    
+    
+            marker_4018822cb1c7ad05507a08813fd3056c.bindTooltip(
+                `<div>
+                     Battle of Dunbar (1650)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4018822cb1c7ad05507a08813fd3056c.setIcon(icon_c60beb8541c880075b7e9e2e74cbbc72);
+            
+    
+            var marker_31005c781575fb1775f5293229777c41 = L.marker(
+                [52.1886, -2.2208],
+                {
+}
+            ).addTo(map_13cac87bbee793e31ca315164307fd1b);
+        
+    
+            var icon_ab96ed35f145e31c2a0832a47a595565 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9475dd3a0568793f09a800e2b5c5c522 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_212d58830376c177a05d66e2a862869c = $(`<div id="html_212d58830376c177a05d66e2a862869c" style="width: 100.0%; height: 100.0%;">         <div style="width: 300px;">             <h4>Battle of Worcester (1651)</h4>             <p><b>Location:</b> Worcester, England</p>             <p><b>Description:</b> Final battle of the English Civil War; Charles II was decisively defeated by Cromwell.</p>         </div>         </div>`)[0];
+                popup_9475dd3a0568793f09a800e2b5c5c522.setContent(html_212d58830376c177a05d66e2a862869c);
+            
+        
+
+        marker_31005c781575fb1775f5293229777c41.bindPopup(popup_9475dd3a0568793f09a800e2b5c5c522)
+        ;
+
+        
+    
+    
+            marker_31005c781575fb1775f5293229777c41.bindTooltip(
+                `<div>
+                     Battle of Worcester (1651)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_31005c781575fb1775f5293229777c41.setIcon(icon_ab96ed35f145e31c2a0832a47a595565);
+            
+    
+            var marker_cdae03b8a52ae1eab0ad14cadf02f94b = L.marker(
+                [56.7361, -3.7831],
+                {
+}
+            ).addTo(map_13cac87bbee793e31ca315164307fd1b);
+        
+    
+            var icon_116aa6c27e66f1c94694a6f08156f694 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightblue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_854a2f580703fa2cef892469ea5c0e40 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_12a057cdd2d60883ba52a4a953602444 = $(`<div id="html_12a057cdd2d60883ba52a4a953602444" style="width: 100.0%; height: 100.0%;">         <div style="width: 300px;">             <h4>Battle of Killiecrankie (1689)</h4>             <p><b>Location:</b> Killiecrankie, Scotland</p>             <p><b>Description:</b> Jacobites defeated government forces, but leader Dundee was killed; rebels later subdued and Scottish clans forced to swear loyalty to King William III.</p>         </div>         </div>`)[0];
+                popup_854a2f580703fa2cef892469ea5c0e40.setContent(html_12a057cdd2d60883ba52a4a953602444);
+            
+        
+
+        marker_cdae03b8a52ae1eab0ad14cadf02f94b.bindPopup(popup_854a2f580703fa2cef892469ea5c0e40)
+        ;
+
+        
+    
+    
+            marker_cdae03b8a52ae1eab0ad14cadf02f94b.bindTooltip(
+                `<div>
+                     Battle of Killiecrankie (1689)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_cdae03b8a52ae1eab0ad14cadf02f94b.setIcon(icon_116aa6c27e66f1c94694a6f08156f694);
+            
+    
+            var marker_4c1a894316d64b64b29deddb6d4ae139 = L.marker(
+                [53.723, -6.417],
+                {
+}
+            ).addTo(map_13cac87bbee793e31ca315164307fd1b);
+        
+    
+            var icon_0d3dd525fed05e07ac19ced31a39a6aa = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightblue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fe688463e6ad1eaddea0029690c2d17d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_76b3cc6591f78c67d1c27d822e343047 = $(`<div id="html_76b3cc6591f78c67d1c27d822e343047" style="width: 100.0%; height: 100.0%;">         <div style="width: 300px;">             <h4>Battle of the Boyne (1690)</h4>             <p><b>Location:</b> Near Drogheda, County Meath, Ireland</p>             <p><b>Description:</b> Protestant King William III defeated the Catholic former king, James II, near the River Boyne in Ireland.</p>         </div>         </div>`)[0];
+                popup_fe688463e6ad1eaddea0029690c2d17d.setContent(html_76b3cc6591f78c67d1c27d822e343047);
+            
+        
+
+        marker_4c1a894316d64b64b29deddb6d4ae139.bindPopup(popup_fe688463e6ad1eaddea0029690c2d17d)
+        ;
+
+        
+    
+    
+            marker_4c1a894316d64b64b29deddb6d4ae139.bindTooltip(
+                `<div>
+                     Battle of the Boyne (1690)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4c1a894316d64b64b29deddb6d4ae139.setIcon(icon_0d3dd525fed05e07ac19ced31a39a6aa);
+            
+    
+            var marker_160847c36d7db546c8c5056fbbc67065 = L.marker(
+                [57.4737, -4.0918],
+                {
+}
+            ).addTo(map_13cac87bbee793e31ca315164307fd1b);
+        
+    
+            var icon_9d8b7f16bddbdbb44d03f8ca8f9c0204 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightblue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_98bfc84e59126e395a3ee2f962613324 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_fc05f38fc206bc1e3fe1c4182ddbe500 = $(`<div id="html_fc05f38fc206bc1e3fe1c4182ddbe500" style="width: 100.0%; height: 100.0%;">         <div style="width: 300px;">             <h4>Battle of Culloden (1746)</h4>             <p><b>Location:</b> Near Inverness, Scotland</p>             <p><b>Description:</b> Charles Edward Stuart (Bonnie Prince Charlie) was defeated by King George II's army; ended the Jacobite uprising and forced Highland clans into submission.</p>         </div>         </div>`)[0];
+                popup_98bfc84e59126e395a3ee2f962613324.setContent(html_fc05f38fc206bc1e3fe1c4182ddbe500);
+            
+        
+
+        marker_160847c36d7db546c8c5056fbbc67065.bindPopup(popup_98bfc84e59126e395a3ee2f962613324)
+        ;
+
+        
+    
+    
+            marker_160847c36d7db546c8c5056fbbc67065.bindTooltip(
+                `<div>
+                     Battle of Culloden (1746)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_160847c36d7db546c8c5056fbbc67065.setIcon(icon_9d8b7f16bddbdbb44d03f8ca8f9c0204);
+            
+</script>
+</html>

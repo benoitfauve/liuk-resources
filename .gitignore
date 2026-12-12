@@ -1,3 +1,9 @@
 .venv/
 __pycache__/
 *.pyc
+Battles_1sheet.xlsx
+Judicial-UK.xlsx
+LITUK-timeline.docx
+.DS_Store
+.claude/
+for_later/
